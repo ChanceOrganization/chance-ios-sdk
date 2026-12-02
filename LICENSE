@@ -34,17 +34,12 @@ You may not:
 The SDK is licensed, not sold. Chance App, Inc. keeps every right in it that this
 license does not give you.
 
-5. Other people's code
-
-The SDK includes open-source code under its own licenses. They are listed in
-THIRD-PARTY-NOTICES, and those licenses apply to that code.
-
-6. Ending
+5. Ending
 
 This license ends when your agreement with Chance ends, or at once if you break it.
 When it ends, stop distributing the SDK in new builds of your apps.
 
-7. No warranty
+6. No warranty
 
 The SDK is provided "as is". Except as Chance's Terms of Service say otherwise, Chance
 gives no warranty of any kind, and is not liable for any damages that come from using

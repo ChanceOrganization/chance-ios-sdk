@@ -3,7 +3,7 @@
 // checksum of each framework's download: don't edit it by hand.
 import PackageDescription
 
-let version = "1.1.0"
+let version = "1.1.1"
 let base = "https://github.com/ChanceOrganization/chance-ios-sdk/releases/download/\(version)"
 
 func framework(_ name: String, _ checksum: String) -> Target {
@@ -22,12 +22,12 @@ let package = Package(
         .library(name: "ChanceLocation", targets: ["ChanceLocation"] + shared),
     ],
     targets: [
-        framework("ChanceSDK", "23fb8d08b784c59c5a666664f941ca44097cfbf803040a5732c4c73f2656a4d3"),
-        framework("ChanceClipSDK", "306f2bf67593f994807fb7ab029cd0f5f92b051b2d9c858603308fd180bfd63d"),
-        framework("ChanceLocation", "e3aaf968a011278f9383d4313296cf9b41d3ba592778695c767aa4918b7d202d"),
-        framework("ChanceWeb", "f29ccf301f5de7cea62965813a4d29e5be3c91c3475b2a8e413c8b53bbb35a5c"),
-        framework("ChanceAnalytics", "2af5f1574db54e68e3d43617f835ba952c684aa38000297088e42025fad38d74"),
-        framework("ChanceAuth", "61b0d098a3c585146a34a5f2a8dfe3a908f0d73136ae6c7dee6637c19c78dd8d"),
-        framework("ChanceContactSync", "d6d659e5526b8fbe90411f249f109974ab0c32ad7678fc0881fa1db85bd28f38"),
+        framework("ChanceSDK", "38717c7bfe661918f95b8fe9591b1b176a45b198e963c8fcfc97aa8661bff035"),
+        framework("ChanceClipSDK", "8054a4fdb8dacbea4ade805ebdf8afdabb71ea1b0c2af7fce13135c463663b19"),
+        framework("ChanceLocation", "7cad61b068bba00242f935231f8bd3362a0bbee966825bac06fe092123da932f"),
+        framework("ChanceWeb", "b5d8c995b9a49fd29291257b163e4fcaf7b0d24ceb3cbbfbe804b192ae61042c"),
+        framework("ChanceAnalytics", "4d99a61799b11593e59f4120246e1692fd955c4f6855ab493fbb0bd41bb4571f"),
+        framework("ChanceAuth", "40a56314f0ccf711f2fa014e069e09be3d5958d0211141a703ad3d504734543d"),
+        framework("ChanceContactSync", "10881d8336aa052d32e6e69dfdc113a116031c2dea41191c4c332d02fd0d94b1"),
     ]
 )

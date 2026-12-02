@@ -17,4 +17,4 @@ App Group, domains and publishable key filled in.
 
 ## License
 
-See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES).
+See [LICENSE](LICENSE). The SDK has no dependencies: it uses Apple's frameworks only.
