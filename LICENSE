@@ -1,0 +1,51 @@
+Chance SDK for iOS: License
+
+Copyright (c) 2026 Chance App, Inc. All rights reserved.
+
+1. What this covers
+
+"The SDK" is the compiled frameworks in this repository and its releases (ChanceSDK,
+ChanceClipSDK, ChanceLocation and the frameworks they need), and their documentation.
+
+2. What you may do
+
+If you have an account with Chance and accept Chance's Terms of Service
+(https://chanceapp.com/terms), Chance grants you a non-exclusive, non-transferable,
+revocable license to:
+
+  a. add the SDK, unmodified, to your own iOS apps and App Clips; and
+  b. distribute the SDK inside those apps, to use Chance's services from them.
+
+3. What you may not do
+
+You may not:
+
+  a. modify the SDK or make works derived from it;
+  b. reverse engineer, decompile or disassemble it, except where the law gives you that
+     right despite this license;
+  c. distribute it on its own, sublicense it, sell it or lend it;
+  d. use it with any service other than Chance's, or to build a product that competes
+     with Chance;
+  e. get around its keys, checks or limits, or use another customer's key; or
+  f. remove or change any notice in it.
+
+4. Ownership
+
+The SDK is licensed, not sold. Chance App, Inc. keeps every right in it that this
+license does not give you.
+
+5. Other people's code
+
+The SDK includes open-source code under its own licenses. They are listed in
+THIRD-PARTY-NOTICES, and those licenses apply to that code.
+
+6. Ending
+
+This license ends when your agreement with Chance ends, or at once if you break it.
+When it ends, stop distributing the SDK in new builds of your apps.
+
+7. No warranty
+
+The SDK is provided "as is". Except as Chance's Terms of Service say otherwise, Chance
+gives no warranty of any kind, and is not liable for any damages that come from using
+the SDK. Where this license and the Terms of Service differ, the Terms of Service win.
